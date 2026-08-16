@@ -65,6 +65,8 @@ void SoundControl_c::sendMessage(msg_t m)
 
 SoundControl_c::SoundControl_c(messaging::PostOffice_c* po) :
     MessageRecipient_i(po),
+    SoundBuffers({std::pair<msgSoundEvent_e, std::pair<sf::SoundBuffer,priority_t>>{ msgSoundEvent_e::NONE, {sf::SoundBuffer(), 0}}}),
+    Sound(SoundBuffers[msgSoundEvent_e::NONE].first),
     LastSoundPriority(-1)
 {
     loadSounds();

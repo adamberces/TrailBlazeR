@@ -38,9 +38,15 @@ bin/trailblazer
 # VC++
 *.pdb
 
+# Binary
+*.exe
+trailblazer
+
 # CMake
 CMakeCache.txt
 cmake_install.cmake
+install_manifest.txt
+compile_commands.json
 CMakeFiles
 build
 Makefile

@@ -24,6 +24,7 @@ class SoundControl_c : public messaging::MessageRecipient_i
 {
     using priority_t = int;
 
+    std::unordered_map<msgSoundEvent_e, std::pair<sf::SoundBuffer, priority_t>> SoundBuffers;
     /// SFML sound player object
     sf::Sound Sound;
 
@@ -33,7 +34,6 @@ class SoundControl_c : public messaging::MessageRecipient_i
     /// priority is bigger.
     priority_t LastSoundPriority;
 
-    std::unordered_map<msgSoundEvent_e, std::pair<sf::SoundBuffer, priority_t>> SoundBuffers;
 
 
     /// Contructs a full path of the sound effect and loads it to a SoundBuffer

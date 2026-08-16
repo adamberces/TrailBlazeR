@@ -23,7 +23,7 @@ If you want to build the game from sources, you'll need the following libraries:
 * GLFW3
 * GLM
 * LibPNG
-* SFML (audio and system components)
+* SFML3 (Audio and System components)
 
 The supplied CMake project file can be used to build the project. I have tested with GCC 9.4.0, but probably any compiler will do the job that supports at least the C++20 standard, however on Windows you might need to work from homebrew libraries.
 
