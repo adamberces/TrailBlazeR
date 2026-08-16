@@ -16,7 +16,7 @@ Music_c::Music_c(std::string fileName)
         throw std::runtime_error("Music_c::Music_c: cannot open " + fileName);
     }
     
-    Music.setLoop(true);
+    Music.setLooping(true);
     Music.setVolume(Constants_s::MUSIC_VOLUME);
     Music.play();
 }  

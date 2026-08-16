@@ -2,7 +2,6 @@
 
 #include <string_view>
 
-
 namespace trailblazer
 {
 
@@ -10,11 +9,11 @@ using namespace std::literals::string_view_literals;
 
 struct Files_s
 {
-    static constexpr auto AUDIO_PATH = "./assets/audio/"sv;
-    static constexpr auto BACKGROUNDS_PATH = "./assets/backgrounds/"sv;
-    static constexpr auto FONT_PATH = "./assets/fonts/font"sv;
-    static constexpr auto MAPS_PATH = "./assets/maps/"sv;
-    static constexpr auto SHADER_PATH = "./assets/shaders/"sv;
+    static constexpr auto AUDIO_PATH = BASEDIR "./assets/audio/"sv;
+    static constexpr auto BACKGROUNDS_PATH = BASEDIR "./assets/backgrounds/"sv;
+    static constexpr auto FONT_PATH = BASEDIR "./assets/fonts/font"sv;
+    static constexpr auto MAPS_PATH = BASEDIR "./assets/maps/"sv;
+    static constexpr auto SHADER_PATH = BASEDIR "./assets/shaders/"sv;
 
     static constexpr auto MUSIC = "music.ogg"sv;
     static constexpr auto TILESCREEN_BACKGROUND = "intro.png"sv;
@@ -77,7 +76,7 @@ struct Constants_s
 
 
     /// Audio control
-    static constexpr int MUSIC_VOLUME = 5;
+    static constexpr int MUSIC_VOLUME = 70.F;
 };
 
 } // namespace trailblazer
